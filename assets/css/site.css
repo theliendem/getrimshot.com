@@ -889,6 +889,13 @@ h1, h2, h3, p { margin: 0; }
   font-weight: 700;
   letter-spacing: -.025em;
 }
+.doc h3 {
+  margin-top: 28px;
+  font-size: 18px;
+  font-weight: 700;
+  letter-spacing: -.015em;
+}
+.doc h3 + ul { margin-top: 8px; }
 .doc p, .doc ul { margin-top: 12px; }
 .doc ul { padding-left: 1.2em; }
 .doc li + li { margin-top: 6px; }
