@@ -4,9 +4,11 @@
 
 Rimshot is for pit musicians, section leaders and anyone whose music changes tempo or meter. It has three modes:
 
-- Show: measure groups with their own count, tempo and time signature, tempo ramps (accelerando and ritardando), accent patterns that accent, play or silence each beat, 1 to 6 subdivisions, section letters A to Z, looping from any measure or section with a two-measure count-off, and a two-measure count-in. Shows can be shared as a link or QR code that plays in any browser.
-- Met: a single-tempo metronome from 10 to 400 BPM with tap tempo and background playback.
-- Tuner: note name and cents readout, with an adjustable reference pitch (A4 = 440 Hz by default). Audio is never recorded, saved or sent anywhere.
+- Show: measure groups with their own count, tempo and time signature, tempo ramps (accelerando and ritardando), 6/8, 9/8 and 12/8 counted in dotted quarters, accent patterns that accent, play or silence each beat, 1 to 6 subdivisions, named sections, notes on each group, undo and redo, looping from any measure or section, starting from any group, a count-in and count-off of one or two measures, and a practice tempo from 10 to 200% with Speed Up Each Repeat for loops. A show can carry a backing track that follows the practice tempo from 50 to 150%, and can be imported from a MIDI or MusicXML file. Shows go into setlists with Previous and Next, sync through iCloud on iPhone, and can be shared as a link or QR code that plays in any browser, or as a .rimshot file.
+- Met: a single-tempo metronome from 10 to 400 BPM with tap tempo, saved tempos, click volume and accent level, beat haptics or a screen flash, and background playback.
+- Tuner: note name and cents readout, with an adjustable reference pitch (A4 = 440 Hz by default), a choice of in-tune window, and a drone on any note. Audio is never recorded, saved or sent anywhere.
+
+A Practice tab tracks time against a daily goal, the last seven days and time per show. On iPhone there's a Home Screen widget, a Control Center control and Siri and Shortcuts actions; on Android, a widget, a Quick Settings tile and launcher shortcuts.
 
 ## Guides
 

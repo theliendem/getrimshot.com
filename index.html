@@ -84,17 +84,23 @@
         ],
         "featureList": [
           "Metronome from 10 to 400 BPM",
-          "Tap tempo",
+          "Tap tempo and saved tempos",
           "1 to 6 subdivisions per beat",
           "Background playback when your phone is locked",
           "Shows built from measure groups, each with its own count, tempo and time signature",
           "Looping from any measure or section, with a count-off between repeats",
           "Tempo ramps for accelerando and ritardando",
           "Accent patterns: accent, play or silence each beat",
-          "Two-measure count-in",
+          "Count-in and count-off of one or two measures",
+          "Practice tempo from 10 to 200%, with Speed Up Each Repeat for loops",
+          "Backing tracks that follow the practice tempo",
+          "Setlists",
+          "Import tempo and meter changes from MIDI or MusicXML",
+          "iCloud sync on iPhone",
           "Share shows with your band",
           "Tuner with note name and cents readout",
-          "Adjustable reference pitch, A4 = 440 Hz by default"
+          "Adjustable reference pitch, A4 = 440 Hz by default",
+          "Drone on any note"
         ],
         "offers": {
           "@type": "Offer",
@@ -151,7 +157,7 @@
             "name": "How do I practice just a tempo change?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "Build the piece as a show, then set the loop to start a couple of bars before the change and end a couple of bars after it. Rimshot plays those bars, counts off two measures, and goes again until you stop it."
+              "text": "Build the piece as a show, then set the loop to start a couple of bars before the change and end a couple of bars after it. Rimshot plays those bars, counts off, and goes again until you stop it."
             }
           },
           {
@@ -175,7 +181,23 @@
             "name": "Can I loop just one section?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "Yes. Pick where to start and stop, from the beginning, any measure or any section letter, and Rimshot repeats it with a two-measure count-off between passes. You can also add a two-measure count-in before the show starts."
+              "text": "Yes. Pick where to start and stop, from the beginning, any measure or any section, and Rimshot repeats it with a count-off between passes. The count-in and count-off can each be one or two measures, or none."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Can I slow a show down while I learn it?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes. Set a practice tempo from 10 to 200% and the whole show follows, ramps included. With a loop on, Speed Up Each Repeat starts slower and adds a few percent each pass until it reaches your practice tempo."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Can I practice along with a recording?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes. Add a backing track to a show and line it up by tapping along with the beat. It plays with the click, and follows the practice tempo from 50 to 150%."
             }
           },
           {
@@ -215,7 +237,7 @@
             "name": "Does Rimshot need an internet connection?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "Nope! The metronome, shows and tuner all run on your device."
+              "text": "Nope! The metronome, shows and tuner all run on your device. On iPhone, iCloud sync catches up the next time you're online."
             }
           }
         ]
@@ -302,8 +324,9 @@
           <ul class="checks">
           <li><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m4.5 10.5 3.5 3.5 7.5-8"/></svg><strong>Looping</strong><span>any bar to any bar</span></li>
           <li><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m4.5 10.5 3.5 3.5 7.5-8"/></svg><strong>Tempo ramps</strong><span>faster or slower</span></li>
+          <li><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m4.5 10.5 3.5 3.5 7.5-8"/></svg><strong>Practice tempo</strong><span>slow it down, build it up</span></li>
+          <li><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m4.5 10.5 3.5 3.5 7.5-8"/></svg><strong>Backing tracks</strong><span>play along with a recording</span></li>
           <li><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m4.5 10.5 3.5 3.5 7.5-8"/></svg><strong>Accent patterns</strong><span>accent, play or mute</span></li>
-          <li><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m4.5 10.5 3.5 3.5 7.5-8"/></svg><strong>Count-in</strong><span>two bars to start</span></li>
           <li><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m4.5 10.5 3.5 3.5 7.5-8"/></svg><strong>Sharing</strong><span>a link or QR code</span></li>
           </ul>
 
@@ -349,7 +372,7 @@
             </div>
             <div>
               <h3>Met mode</h3>
-              <p>A plain metronome for when you need one tempo. 10–400 BPM, tap tempo, up to six subdivisions, and it keeps time with your phone locked.</p>
+              <p>A plain metronome for when you need one tempo. 10–400 BPM, tap tempo, saved tempos, up to six subdivisions, and it keeps time with your phone locked.</p>
               <p>If your music stays at one tempo, any metronome will do. Rimshot is for the pieces that don't.</p>
             </div>
           </article>
@@ -363,7 +386,7 @@
             </div>
             <div>
               <h3>Tuner</h3>
-              <p>Play a note and see how many cents you're off. A4 = 440 Hz by default, and adjustable. The microphone is never recorded.</p>
+              <p>Play a note and see how many cents you're off, or play a drone to tune against. A4 = 440 Hz by default, and adjustable. The microphone is never recorded.</p>
             </div>
           </article>
         </div>
@@ -395,10 +418,11 @@
       <div class="wrap split free-split">
         <div class="copy">
           <h2>Everything in Rimshot, free<span class="dot">.</span></h2>
-          <p class="body">The full show builder, looping, ramps and tuner cost $0. Other practice apps charge for theirs, as a $6.99 download, a Pro upgrade or a monthly subscription. Practice tools locked behind subscriptions are a tax on students, so Rimshot has none.</p>
+          <p class="body">The full show builder, backing tracks, looping, ramps and tuner cost $0. Other practice apps charge for theirs, as a $6.99 download, a Pro upgrade or a monthly subscription. Practice tools locked behind subscriptions are a tax on students, so Rimshot has none.</p>
         </div>
         <ul class="list free-list">
-          <li><span class="k">Shows, looping and tempo ramps</span><span class="v">Free</span></li>
+          <li><span class="k">Shows, setlists, looping and tempo ramps</span><span class="v">Free</span></li>
+          <li><span class="k">Backing tracks and practice tempo</span><span class="v">Free</span></li>
           <li><span class="k">Sharing a link or QR code</span><span class="v">Free</span></li>
           <li><span class="k">Met mode and the tuner</span><span class="v">Free</span></li>
           <li><span class="k">Ads, in-app purchases, subscriptions</span><span class="v">None</span></li>
@@ -433,7 +457,7 @@
           </details>
           <details>
             <summary>How do I practice just a tempo change?<svg viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 2 5 5-5 5"/></svg></summary>
-            <p>Build the piece as a show, then set the loop to start a couple of bars before the change and end a couple of bars after it. Rimshot plays those bars, counts off two measures, and goes again until you stop it.</p>
+            <p>Build the piece as a show, then set the loop to start a couple of bars before the change and end a couple of bars after it. Rimshot plays those bars, counts off, and goes again until you stop it.</p>
           </details>
           <details>
             <summary>What's a show?<svg viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 2 5 5-5 5"/></svg></summary>
@@ -445,7 +469,15 @@
           </details>
           <details>
             <summary>Can I loop just one section?<svg viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 2 5 5-5 5"/></svg></summary>
-            <p>Yes. Pick where to start and stop, from the beginning, any measure or any section letter, and Rimshot repeats it with a two-measure count-off between passes. You can also add a two-measure count-in before the show starts.</p>
+            <p>Yes. Pick where to start and stop, from the beginning, any measure or any section, and Rimshot repeats it with a count-off between passes. The count-in and count-off can each be one or two measures, or none.</p>
+          </details>
+          <details>
+            <summary>Can I slow a show down while I learn it?<svg viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 2 5 5-5 5"/></svg></summary>
+            <p>Yes. Set a practice tempo from 10 to 200% and the whole show follows, ramps included. With a loop on, Speed Up Each Repeat starts slower and adds a few percent each pass until it reaches your practice tempo.</p>
+          </details>
+          <details>
+            <summary>Can I practice along with a recording?<svg viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 2 5 5-5 5"/></svg></summary>
+            <p>Yes. Add a backing track to a show and line it up by tapping along with the beat. It plays with the click, and follows the practice tempo from 50 to 150%.</p>
           </details>
           <details>
             <summary>Can I share a show with my band?<svg viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 2 5 5-5 5"/></svg></summary>
@@ -465,7 +497,7 @@
           </details>
           <details>
             <summary>Does Rimshot need an internet connection?<svg viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 2 5 5-5 5"/></svg></summary>
-            <p>Nope! The metronome, shows and tuner all run on your device.</p>
+            <p>Nope! The metronome, shows and tuner all run on your device. On iPhone, iCloud sync catches up the next time you're online.</p>
           </details>
         </div>
       </div>
