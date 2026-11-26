@@ -718,9 +718,11 @@ h1, h2, h3, p { margin: 0; }
 }
 .tl-beat.is-done { background: var(--beat-done); }
 .tl-beat.is-now { background: var(--accent); }
+/* Section names run up to 16 characters. One that's wider than its group
+   shortens with an ellipsis rather than pushing the label out. */
 .tl-section {
   flex: none;
-  max-width: 8em;
+  max-width: 100%;
   overflow: hidden;
   text-overflow: ellipsis;
   padding: 0 6px;

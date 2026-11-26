@@ -1,7 +1,9 @@
 // Rimshot — /s/, a shared show.
 //
 // The apps share a show as https://getrimshot.com/s/#1.<data>, where <data> is
-// base64url (no padding) of raw DEFLATE of the show's JSON. The show lives in
+// base64url (no padding) of raw DEFLATE of the show's JSON. The version is 2
+// when any group is counted in dotted quarters ("u": 3), so an older page
+// refuses it rather than playing it at the wrong speed. The show lives in
 // the fragment, so it never reaches the server. This page decodes it, plays it
 // with show-player.js and offers to open it in the app.
 
@@ -46,7 +48,7 @@
     const dot = payload.indexOf(".");
     if (dot < 0 || payload.length > 65536) throw fail("unreadable");
     const version = payload.slice(0, dot);
-    if (version !== "1") throw fail(/^\d+$/.test(version) && Number(version) > 1 ? "newer" : "unreadable");
+    if (version !== "1" && version !== "2") throw fail(/^\d+$/.test(version) && Number(version) > 2 ? "newer" : "unreadable");
     if (!canInflate()) throw fail("browser");
     try {
       let b64 = payload.slice(dot + 1).replace(/-/g, "+").replace(/_/g, "/");
@@ -78,8 +80,12 @@
     json.g.forEach((raw, i) => {
       const g = raw && typeof raw === "object" ? raw : {};
       const sig = /^(\d+)\/(\d+)$/.exec(text(g.t));
-      const beats = sig ? clamp(sig[1], 1, 12, 4) : 4;
+      const top = sig ? clamp(sig[1], 1, 12, 4) : 4;
       const unit = sig ? clamp(sig[2], 1, 32, 4) : 4;
+      // Three written eighths a beat, and only in 6/8, 9/8 or 12/8. Then the
+      // BPM is a dotted-quarter tempo and 6/8 has two beats a bar.
+      const dotted = Number(g.u) === 3 && unit === 8 && [6, 9, 12].includes(top);
+      const beats = dotted ? top / 3 : top;
       const bpm = clamp(g.b ?? 120, 40, 300, 120);
       // A linked ramp starts at the previous group's tempo. On the first group it isn't linked.
       const linked = Number(g.f) === 1 && i > 0;
@@ -90,7 +96,9 @@
       groups.push({
         count: clamp(g.m ?? 1, 1, 999, 1),
         beats,
+        top,
         unit,
+        dotted,
         bpm,
         start,
         accents: Array.from({ length: beats }, (_, b) => ACCENTS[letters[b]] || (b === 0 ? "accented" : "normal")),
