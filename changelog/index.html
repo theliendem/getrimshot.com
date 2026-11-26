@@ -20,7 +20,7 @@
   <meta name="theme-color" content="#000000">
   <link rel="icon" href="/assets/icon/favicon.png" type="image/png">
   <link rel="apple-touch-icon" href="/assets/icon/apple-touch-icon.png">
-  <link rel="stylesheet" href="/assets/css/site.css?v=5ec1b0ee">
+  <link rel="stylesheet" href="/assets/css/site.css?v=55b27114">
   <script>try{var t=localStorage.getItem("theme");if(t==="light"||t==="dark")document.documentElement.dataset.theme=t}catch(e){}if(/Android/i.test(navigator.userAgent))document.documentElement.dataset.platform="android"</script>
   <script type="module">
     import { analytics } from 'https://esm.sh/@heycatch/sdk@0.8.5';
@@ -89,129 +89,140 @@
     <!-- App version dates are the dates each version was finished in the app's
          repository. Change them to the App Store release dates if those differ. -->
 
-    <h2><time datetime="2026-11-26">November 26, 2026</time> · Rimshot 3.0</h2>
-    <p>The biggest update since launch. Rimshot 3.0 adds setlists, backing tracks, tempo map import and iCloud sync, and gives the editor, the practice tools, the metronome and the tuner a lot more to work with. Everything here is on iPhone and Android unless it says otherwise.</p>
+    <div class="releases">
+      <details class="release">
+        <summary><h2><time datetime="2026-11-26">November 26, 2026</time> · Rimshot 3.0</h2><svg viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 2 5 5-5 5"/></svg></summary>
+        <p>The biggest update since launch. Rimshot 3.0 adds setlists, backing tracks, tempo map import and iCloud sync, and gives the editor, the practice tools, the metronome and the tuner a lot more to work with. Everything here is on iPhone and Android unless it says otherwise.</p>
 
-    <h3>Library</h3>
-    <ul>
-      <li>Setlists: put shows in order for a gig, then move through them with Previous and Next.</li>
-      <li>Search your shows and sort them by name, last edited or date created.</li>
-      <li>Each show in the list now shows its measures, running time, tempo range and sections.</li>
-      <li>Open a .rimshot or show file from Files, Mail or AirDrop on iPhone, or from your files or email on Android.</li>
-      <li>Share a show as a link. Anyone you send it to can hear it on getrimshot.com before they install Rimshot.</li>
-    </ul>
+        <h3>Library</h3>
+        <ul>
+          <li>Setlists: put shows in order for a gig, then move through them with Previous and Next.</li>
+          <li>Search your shows and sort them by name, last edited or date created.</li>
+          <li>Each show in the list now shows its measures, running time, tempo range and sections.</li>
+          <li>Open a .rimshot or show file from Files, Mail or AirDrop on iPhone, or from your files or email on Android.</li>
+          <li>Share a show as a link. Anyone you send it to can hear it on getrimshot.com before they install Rimshot.</li>
+        </ul>
 
-    <h3>iCloud sync (iPhone)</h3>
-    <ul>
-      <li>Shows, setlists and backing tracks sync across your devices through your own iCloud. It's on by default, and you can turn it off in Settings. The <a href="/privacy/">privacy policy</a> has the details.</li>
-    </ul>
+        <h3>iCloud sync (iPhone)</h3>
+        <ul>
+          <li>Shows, setlists and backing tracks sync across your devices through your own iCloud. It's on by default, and you can turn it off in Settings. The <a href="/privacy/">privacy policy</a> has the details.</li>
+        </ul>
 
-    <h3>Backing tracks</h3>
-    <ul>
-      <li>Add a recording to a show and it plays along with the click.</li>
-      <li>Line it up by tapping along with the beat, then nudge it if it's close but not quite.</li>
-      <li>Slow it down to practice. The track follows the practice tempo from 50 to 150%, and the click stays in time with it.</li>
-    </ul>
+        <h3>Backing tracks</h3>
+        <ul>
+          <li>Add a recording to a show and it plays along with the click.</li>
+          <li>Line it up by tapping along with the beat, then nudge it if it's close but not quite.</li>
+          <li>Slow it down to practice. The track follows the practice tempo from 50 to 150%, and the click stays in time with it.</li>
+        </ul>
 
-    <h3>Tempo map import</h3>
-    <ul>
-      <li>Import a MIDI or MusicXML file and Rimshot builds the show from its tempo and time signature changes.</li>
-    </ul>
+        <h3>Tempo map import</h3>
+        <ul>
+          <li>Import a MIDI or MusicXML file and Rimshot builds the show from its tempo and time signature changes.</li>
+        </ul>
 
-    <h3>Show editor</h3>
-    <ul>
-      <li>Count 6/8, 9/8 and 12/8 in dotted quarters: 6/8 in two, 9/8 in three, 12/8 in four.</li>
-      <li>Name sections anything you like, up to 16 characters, instead of picking a letter.</li>
-      <li>Add notes to a group. They show while that group plays.</li>
-      <li>Duplicate a group, or insert a new one below it.</li>
-      <li>Undo and redo.</li>
-      <li>Tap a beat to cycle it through normal, accented and silent.</li>
-      <li>Name a show when you create it.</li>
-    </ul>
+        <h3>Show editor</h3>
+        <ul>
+          <li>Count 6/8, 9/8 and 12/8 in dotted quarters: 6/8 in two, 9/8 in three, 12/8 in four.</li>
+          <li>Name sections anything you like, up to 16 characters, instead of picking a letter.</li>
+          <li>Add notes to a group. They show while that group plays.</li>
+          <li>Duplicate a group, or insert a new one below it.</li>
+          <li>Undo and redo.</li>
+          <li>Tap a beat to cycle it through normal, accented and silent.</li>
+          <li>Name a show when you create it.</li>
+        </ul>
 
-    <h3>Practice tools</h3>
-    <ul>
-      <li>Start playing from any group, not just the top.</li>
-      <li>Count-in and count-off of 1 or 2 bars, or none.</li>
-      <li>Practice tempo from 10 to 200%, ramps included.</li>
-      <li>Speed Up Each Repeat raises a loop's tempo a step on every pass.</li>
-      <li>On iPhone, the beat lights follow the audio itself, so they light with the click you hear.</li>
-    </ul>
+        <h3>Practice tools</h3>
+        <ul>
+          <li>Start playing from any group, not just the top.</li>
+          <li>Count-in and count-off of 1 or 2 bars, or none.</li>
+          <li>Practice tempo from 10 to 200%, ramps included.</li>
+          <li>Speed Up Each Repeat raises a loop's tempo a step on every pass.</li>
+          <li>On iPhone, the beat lights follow the audio itself, so they light with the click you hear.</li>
+        </ul>
 
-    <h3>Practice tab</h3>
-    <ul>
-      <li>A new tab with today against a daily goal, the last seven days, your lifetime stats and the time you've spent on each show.</li>
-    </ul>
+        <h3>Practice tab</h3>
+        <ul>
+          <li>A new tab with today against a daily goal, the last seven days, your lifetime stats and the time you've spent on each show.</li>
+        </ul>
 
-    <h3>Metronome</h3>
-    <ul>
-      <li>Save tempos and load them with a tap.</li>
-      <li>Set the click volume and how strong the accent is.</li>
-      <li>Feel each beat as a haptic, or see it as a flash of the screen.</li>
-      <li>Hold − or + to change the tempo quickly.</li>
-      <li>Tap tempo works across the full range, 10 to 400 BPM.</li>
-      <li>The Met screen fits without scrolling.</li>
-      <li>A new click sound, Rimshot, and a preview of each sound when you pick it in Settings.</li>
-      <li>The screen stays awake while Rimshot plays.</li>
-    </ul>
+        <h3>Metronome</h3>
+        <ul>
+          <li>Save tempos and load them with a tap.</li>
+          <li>Set the click volume and how strong the accent is.</li>
+          <li>Feel each beat as a haptic, or see it as a flash of the screen.</li>
+          <li>Hold − or + to change the tempo quickly.</li>
+          <li>Tap tempo works across the full range, 10 to 400 BPM.</li>
+          <li>The Met screen fits without scrolling.</li>
+          <li>A new click sound, Rimshot, and a preview of each sound when you pick it in Settings.</li>
+          <li>The screen stays awake while Rimshot plays.</li>
+        </ul>
 
-    <h3>Tuner</h3>
-    <ul>
-      <li>Play a drone on any note, in octaves 1 to 6.</li>
-      <li>A haptic when you're in tune, and a choice of how close counts as in tune: 3, 5 or 10 cents.</li>
-    </ul>
+        <h3>Tuner</h3>
+        <ul>
+          <li>Play a drone on any note, in octaves 1 to 6.</li>
+          <li>A haptic when you're in tune, and a choice of how close counts as in tune: 3, 5 or 10 cents.</li>
+        </ul>
 
-    <h3>Everywhere</h3>
-    <ul>
-      <li>On iPhone, a Home Screen widget, a Control Center control, and Siri and Shortcuts actions to start the metronome, set the tempo or play a show.</li>
-      <li>On Android, a home screen widget, a Quick Settings tile and launcher shortcuts.</li>
-      <li>Toasts instead of pop-up alerts.</li>
-      <li>Cleaner, shorter text throughout.</li>
-    </ul>
-
-    <h2><time datetime="2026-11-07">November 7, 2026</time> · Website</h2>
-    <ul>
-      <li>Added this changelog and an <a href="/about/">about page</a>.</li>
-    </ul>
-
-    <h2><time datetime="2026-10-31">October 31, 2026</time> · Website</h2>
-    <ul>
-      <li>A shared show link now plays right in the browser, so anyone you send it to can hear the show before they install Rimshot.</li>
-      <li>New pages on using Rimshot for <a href="/musical-theater/">musical theater</a> and <a href="/marching-band/">marching band</a>.</li>
-    </ul>
-
-    <h2><time datetime="2026-10-26">October 26, 2026</time> · Rimshot 2.0</h2>
-    <ul>
-      <li>Tempo ramps: turn a group into an accelerando or a ritardando, on iPhone and Android.</li>
-      <li>Show looping, with a two-measure count-off between passes.</li>
-      <li>Play and pause from the lock screen: Live Activity and Now Playing controls on iPhone, media controls on Android.</li>
-      <li>A compact Show header that highlights the group that's playing.</li>
-      <li>A new look and practice stats.</li>
-      <li>The tuner keeps listening while it's on screen.</li>
-    </ul>
-
-    <h2><time datetime="2026-10-16">October 16, 2026</time> · Rimshot 1.3</h2>
-    <ul>
-      <li>New onboarding and a guided tour of Show mode, on iPhone and Android.</li>
-    </ul>
-
-    <h2><time datetime="2026-10-14">October 14, 2026</time> · Android</h2>
-    <ul>
-      <li>Rimshot for Android opened as a closed beta on Google Play. <a href="/android/">Here's how to join</a>.</li>
-    </ul>
-
-    <h2><time datetime="2026-10-13">October 13, 2026</time> · Rimshot 1.2.1</h2>
-    <ul>
-      <li>A welcome tour for new users.</li>
-      <li>Smoother motion and refreshed icons.</li>
-    </ul>
-
-    <h2><time datetime="2026-10-05">October 5, 2026</time> · Rimshot 1.1</h2>
-    <ul>
-      <li>A tuner that shows the note you're playing and how many cents off it is.</li>
-      <li>New click sounds.</li>
-      <li>Layouts for iPad and landscape.</li>
-    </ul>
+        <h3>Everywhere</h3>
+        <ul>
+          <li>On iPhone, a Home Screen widget, a Control Center control, and Siri and Shortcuts actions to start the metronome, set the tempo or play a show.</li>
+          <li>On Android, a home screen widget, a Quick Settings tile and launcher shortcuts.</li>
+          <li>Toasts instead of pop-up alerts.</li>
+          <li>Cleaner, shorter text throughout.</li>
+        </ul>
+      </details>
+      <details class="release">
+        <summary><h2><time datetime="2026-11-07">November 7, 2026</time> · Website</h2><svg viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 2 5 5-5 5"/></svg></summary>
+        <ul>
+          <li>Added this changelog and an <a href="/about/">about page</a>.</li>
+        </ul>
+      </details>
+      <details class="release">
+        <summary><h2><time datetime="2026-10-31">October 31, 2026</time> · Website</h2><svg viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 2 5 5-5 5"/></svg></summary>
+        <ul>
+          <li>A shared show link now plays right in the browser, so anyone you send it to can hear the show before they install Rimshot.</li>
+          <li>New pages on using Rimshot for <a href="/musical-theater/">musical theater</a> and <a href="/marching-band/">marching band</a>.</li>
+        </ul>
+      </details>
+      <details class="release">
+        <summary><h2><time datetime="2026-10-26">October 26, 2026</time> · Rimshot 2.0</h2><svg viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 2 5 5-5 5"/></svg></summary>
+        <ul>
+          <li>Tempo ramps: turn a group into an accelerando or a ritardando, on iPhone and Android.</li>
+          <li>Show looping, with a two-measure count-off between passes.</li>
+          <li>Play and pause from the lock screen: Live Activity and Now Playing controls on iPhone, media controls on Android.</li>
+          <li>A compact Show header that highlights the group that's playing.</li>
+          <li>A new look and practice stats.</li>
+          <li>The tuner keeps listening while it's on screen.</li>
+        </ul>
+      </details>
+      <details class="release">
+        <summary><h2><time datetime="2026-10-16">October 16, 2026</time> · Rimshot 1.3</h2><svg viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 2 5 5-5 5"/></svg></summary>
+        <ul>
+          <li>New onboarding and a guided tour of Show mode, on iPhone and Android.</li>
+        </ul>
+      </details>
+      <details class="release">
+        <summary><h2><time datetime="2026-10-14">October 14, 2026</time> · Android</h2><svg viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 2 5 5-5 5"/></svg></summary>
+        <ul>
+          <li>Rimshot for Android opened as a closed beta on Google Play. <a href="/android/">Here's how to join</a>.</li>
+        </ul>
+      </details>
+      <details class="release">
+        <summary><h2><time datetime="2026-10-13">October 13, 2026</time> · Rimshot 1.2.1</h2><svg viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 2 5 5-5 5"/></svg></summary>
+        <ul>
+          <li>A welcome tour for new users.</li>
+          <li>Smoother motion and refreshed icons.</li>
+        </ul>
+      </details>
+      <details class="release">
+        <summary><h2><time datetime="2026-10-05">October 5, 2026</time> · Rimshot 1.1</h2><svg viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 2 5 5-5 5"/></svg></summary>
+        <ul>
+          <li>A tuner that shows the note you're playing and how many cents off it is.</li>
+          <li>New click sounds.</li>
+          <li>Layouts for iPad and landscape.</li>
+        </ul>
+      </details>
+    </div>
   </main>
 
   <footer class="footer">

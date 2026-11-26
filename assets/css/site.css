@@ -897,6 +897,31 @@ h1, h2, h3, p { margin: 0; }
 }
 .doc h3 + ul { margin-top: 8px; }
 .doc p, .doc ul { margin-top: 12px; }
+/* Changelog: each release is collapsed to its title until opened. */
+.doc .releases { margin-top: 40px; border-bottom: 1px solid var(--sep); }
+.release { border-top: 1px solid var(--sep); }
+.release summary {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  padding: 20px 0;
+  cursor: pointer;
+  list-style: none;
+}
+.release summary::-webkit-details-marker { display: none; }
+.doc .release h2 { margin: 0; font-size: 20px; }
+.release summary svg {
+  width: 14px;
+  height: 14px;
+  flex: none;
+  color: var(--text-3);
+  transition: transform .25s var(--ease);
+}
+.release[open] summary svg { transform: rotate(90deg); }
+.release summary:hover svg { color: var(--text-2); }
+.doc .release > :nth-child(2) { margin-top: 0; }
+.release > :last-child { margin-bottom: 28px; }
 .doc ul { padding-left: 1.2em; }
 .doc li + li { margin-top: 6px; }
 .doc .list, .doc .faq { margin-top: 20px; }
