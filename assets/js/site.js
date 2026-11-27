@@ -75,10 +75,10 @@
   applyTheme(root.dataset.theme === "light" ? "light" : "dark");
 
   // ---------- Platform ----------
-  // On Android, "Get the app" leads to the beta steps instead of the App Store.
+  // On Android, "Get the app" leads to Google Play instead of the App Store.
 
   if (root.dataset.platform === "android") {
-    document.querySelectorAll("[data-get-app]").forEach((a) => (a.href = "/android/"));
+    document.querySelectorAll("[data-get-app]").forEach((a) => (a.href = "https://play.google.com/store/apps/details?id=com.neildembla.rimshot"));
   }
 
   // ---------- Nav hairline on scroll ----------

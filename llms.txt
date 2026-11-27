@@ -1,6 +1,6 @@
 # Rimshot
 
-> Rimshot is a free metronome for music that changes tempo and time signature. Build a piece from groups of measures, each with its own tempo and time signature, then loop the bars around any change, with a count-off between passes, until the transition is automatic. It's on iPhone and in closed beta on Android. There are no ads, in-app purchases, subscriptions or accounts, and the app collects no data. On iPhone, shows sync through the user's own private iCloud, which the developer never sees.
+> Rimshot is a free metronome for music that changes tempo and time signature. Build a piece from groups of measures, each with its own tempo and time signature, then loop the bars around any change, with a count-off between passes, until the transition is automatic. It's on iPhone and Android. There are no ads, in-app purchases, subscriptions or accounts, and the app collects no data. On iPhone, shows sync through the user's own private iCloud, which the developer never sees.
 
 Rimshot is for pit musicians, section leaders and anyone whose music changes tempo or meter. It has three modes:
 
@@ -19,7 +19,7 @@ A Practice tab tracks time against a daily goal, the last seven days and time pe
 ## Get the app
 
 - [App Store (iPhone and iPad)](https://apps.apple.com/us/app/rimshot-metronome/id6816163060)
-- [Android closed beta](https://getrimshot.com/android/): how to join on Google Play
+- [Google Play (Android)](https://play.google.com/store/apps/details?id=com.neildembla.rimshot)
 
 ## About
 

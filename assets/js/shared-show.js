@@ -9,7 +9,7 @@
 
 (() => {
   const APP_STORE = "https://apps.apple.com/us/app/rimshot-metronome/id6816163060";
-  const ANDROID_BETA = "https://getrimshot.com/android/";
+  const GOOGLE_PLAY = "https://play.google.com/store/apps/details?id=com.neildembla.rimshot";
 
   const ua = navigator.userAgent;
   const isAndroid = /Android/i.test(ua);
@@ -137,7 +137,7 @@
     if (isIOS) {
       openBtn.href = `rimshot://s?d=${d}`;
     } else if (isAndroid) {
-      openBtn.href = `intent://s?d=${d}#Intent;scheme=rimshot;package=com.neildembla.rimshot;S.browser_fallback_url=${encodeURIComponent(ANDROID_BETA)};end`;
+      openBtn.href = `intent://s?d=${d}#Intent;scheme=rimshot;package=com.neildembla.rimshot;S.browser_fallback_url=${encodeURIComponent(GOOGLE_PLAY)};end`;
     } else {
       // On a computer, the phone is where the app is.
       openBtn.hidden = true;
